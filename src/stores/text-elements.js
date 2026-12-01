@@ -14,13 +14,13 @@ export default {
             },
             info: {
                 title: 'hydra',
-                subtitle: 'live coding video synth',
+                subtitle: 'OSS Playground: 코드로 그리는 실시간 영상',
                 description: 'Hydra is live code-able video synth and coding environment that runs directly in the browser. It is free and open-source and made for beginners and experts alike.',
                 'get-started-title': 'To get started:',
-                'get-started-list': [
-                    'Close this window',
-                    'Change some numbers',
-                    'Type Ctrl + Shift + Enter'
+                  'get-started-list': [
+                    '이 창을 닫으세요',
+                    '코드의 숫자를 바꿔 보세요',
+                    'Ctrl + Shift + Enter를 눌러 실행하세요'
                 ],
                 'description-detailed': 'Hydra is written in JavaScript and compiles to WebGL under the hood. The syntax is inspired by analog modular synthesis, in which chaining or patching a set of transformations together generates a visual result.',
                 'uses': 'Hydra can be used:',
